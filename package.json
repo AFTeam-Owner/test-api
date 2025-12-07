@@ -1,0 +1,17 @@
+{
+  "name": "img-gen",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for AI image generation",
+  "main": "worker.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
+
